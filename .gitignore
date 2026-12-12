@@ -1,0 +1,12 @@
+# Map output: everything the scripts write into runs/
+runs/
+
+# Agency and social-media logos: not ours to redistribute, so each user downloads their own
+assets/noaa.png
+assets/nws.png
+assets/facebook.png
+assets/twitter.png
+assets/youtube.png
+
+# Python cache
+__pycache__/
